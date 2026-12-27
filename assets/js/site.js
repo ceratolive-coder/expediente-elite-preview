@@ -8,7 +8,7 @@
      video (por ejemplo: "https://www.youtube.com/watch?v=XXXXXXXXXXX").
      Todos los enlaces con data-video-link apuntarán al video. Mientras
      esté vacío, apuntan al canal @ExpedienteÉlite.                              */
-  var VIDEO_URL = "";
+  var VIDEO_URL = "https://www.youtube.com/watch?v=uRhXEiFZHAo";
 
   /* ── Canal oficial (no cambiar salvo que cambie el handle) ────────────── */
   var CHANNEL_URL = "https://www.youtube.com/@Expediente%C3%89lite";
